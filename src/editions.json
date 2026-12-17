@@ -3,8 +3,8 @@
     "id": "tb",
     "name": "Trouble Brewing",
     "author": "The Pandemonium Institute",
-    "description": "Clouds roll in over Ravenswood Bluff, engulfing this sleepy town and its superstitious inhabitants in foreboding shadow. Freshly-washed clothes dance eerily on lines strung between cottages. Chimneys cough plumes of smoke into the air. Exotic scents waft through cracks in windows and under doors, as hidden cauldrons lay bubbling. An unusually warm Autumn breeze wraps around vine-covered walls and whispers ominously to those brave enough to walk the cobbled streets.\n\nAnxious mothers call their children home from play, as thunder begins to clap on the horizon. If you listen more closely, however, noises stranger still can be heard echoing from the neighbouring forest. Under the watchful eye of a looming monastery, silhouetted figures skip from doorway to doorway. Those who can read the signs know there is... Trouble Brewing.",
-    "level": "Beginner",
+    "description": "Les nuages s’amassent au-dessus de Ravenswood Bluff, plongeant cette ville endormie et ses habitants superstitieux dans une ombre inquiétante. Le linge fraîchement lavé danse étrangement sur les fils tendus entre les chaumières. Les cheminées crachent des panaches de fumée dans l’air. Des effluves exotiques s’échappent des fissures des fenêtres et sous les portes, tandis que des chaudrons cachés bouillonnent. Une brise d’automne anormalement chaude enveloppe les murs couverts de vigne et murmure de sombres présages à ceux qui osent arpenter les rues pavées.\n\nLes mères inquiètes rappellent leurs enfants à la maison, alors que le tonnerre commence à gronder à l’horizon. En prêtant l’oreille, on entend toutefois des bruits plus étranges encore résonner depuis la forêt voisine. Sous le regard vigilant d’un monastère menaçant, des silhouettes se faufilent de porte en porte. Ceux qui savent lire les signes le sentent... il y a du Trouble Brewing.",
+    "level": "Débutant",
     "roles": [
       "washerwoman",
       "librarian",
@@ -86,8 +86,8 @@
     "id": "bmr",
     "name": "Bad Moon Rising",
     "author": "The Pandemonium Institute",
-    "description": "The sun is swallowed by a jagged horizon as another winter's day surrenders to the night. Flecks of orange and red decay into deeper browns, the forest transforming in silent anticipation of the coming snow.\n\nRavenous wolves howl from the bowels of a rocky crevasse beyond the town borders, sending birds scattering from their cozy rooks. Travellers hurry into the inn, seeking shelter from the gathering chill. They warm themselves with hot tea, sweet strains of music and hearty ale, unaware that strange and nefarious eyes stalk them from the ruins of this once great city.\n\nTonight, even the livestock know there is a... Bad Moon Rising.",
-    "level": "Intermediate",
+    "description": "Le soleil est englouti par un horizon dentelé tandis qu’une nouvelle journée d’hiver s’abandonne à la nuit. Des éclats d’orange et de rouge s’estompent pour laisser place à des bruns plus profonds, la forêt se transformant dans l’attente silencieuse de la neige à venir.\n\nDes loups affamés hurlent depuis les entrailles d’une crevasse rocheuse au-delà des limites de la ville, faisant fuir les oiseaux de leurs perchoirs. Les voyageurs se pressent à l’auberge, cherchant un abri contre le froid grandissant. Ils se réchauffent avec du thé chaud, de douces mélodies et une bière généreuse, sans savoir que des yeux étranges et malveillants les observent depuis les ruines de cette cité jadis grandiose.\n\nCe soir, même le bétail sait qu’une... Bad Moon Rising se lève.",
+    "level": "Intermédiaire",
     "roles": [
       "grandmother",
       "sailor",
@@ -180,8 +180,8 @@
     "id": "snv",
     "name": "Sects & Violets",
     "author": "The Pandemonium Institute",
-    "description": "Vibrant spring gives way to a warm and inviting summer. Flowers of every description blossom as far as the eye can see, tenderly nurtured in public gardens and window boxes overlooking the lavish promenade. Birds sing, artists paint and philosophers ponder life's greatest mysteries inside a bustling tavern as a circus pitches its endearingly ragged tent on the edge of town.\n\nAs the townsfolk bask in frivolity and mischief, indulging themselves in fine entertainment and even finer wine, dark and clandestine forces are assembling. Witches and cults lurk in majestic ruins on the fringes of the community, hosting secret meetings in underground caves and malevolently plotting the downfall of Ravenswood Bluff and its revelers.\n\nThe time is ripe for... Sects & Violets.",
-    "level": "Intermediate",
+    "description": "Un printemps éclatant laisse place à un été chaud et accueillant. Des fleurs de toutes sortes s’épanouissent à perte de vue, tendrement entretenues dans les jardins publics et les jardinières surplombant la somptueuse promenade. Les oiseaux chantent, les artistes peignent et les philosophes méditent sur les plus grands mystères de la vie à l’intérieur d’une taverne animée, tandis qu’un cirque plante son chapiteau agréablement rapiécé à l’orée de la ville.\n\nAlors que les villageois s’adonnent à la frivolité et aux espiègleries, profitant de beaux divertissements et d’un vin encore meilleur, des forces obscures et clandestines se rassemblent. Sorcières et cultes rôdent dans des ruines majestueuses aux marges de la communauté, tenant des réunions secrètes dans des grottes souterraines et complotant la chute de Ravenswood Bluff et de ses fêtards.\n\nL’heure est venue pour... Sects & Violets.",
+    "level": "Intermédiaire",
     "roles": [
       "clockmaker",
       "dreamer",
